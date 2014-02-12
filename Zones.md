@@ -1,4 +1,4 @@
-The TeamSpeak3 plugin uses *zones*. This page will explain what they are and how you can use them. 
+The TeamSpeak3 plugin uses *zones*. This page will explain what they are, how you can use them, and how to add more of them. 
 
 # What are *zones*? #
 After you have installed the TeamSpeak3 plugin, you may notice that when entering the Menu Manager in the Admin Area of your e107 v2 installation, three new menus have been added: teamspeak3_viewer_zone1, teamspeak3_viewer_zone2 and teamspeak3_viewer_zone3. Each of these *zones* are areas in which can decide to display one or more TeamSpeak viewers. You could also say that each zone is sub-menu area. Each *zone* can display an unlimited number of TeamSpeak viewers. 
@@ -20,7 +20,7 @@ By default, the plugin comes with three *zones*. You can however easily add more
     $viewer_class->viewer_zone('1'); 
     ```
 
-    To
+    to
 
     ```php
    // Display TS3 servers in zone X
