@@ -10,6 +10,7 @@ Please read through this information carefully to ensure proper functionality of
 If your website is running on anything lower than PHP 5.3.0,  you are over  **FOUR YEARS  behind on schedule!** PHP 5.3.0 was released on the 30th of June 2009, do something!
 
 ##  ServerQuery, Caching & Whitelisting ##
+### ServerQuery ###
 This plugin uses the TeamSpeak ServerQuery functionality to retrieve information such as channels and current active clients on your TeamSpeak server. This information is then displayed in for example the viewer menu's. 
 
 The ServerQuery functionality sends an information request to your TeamSpeak3 server everytime you load a page on your website (assuming you have activated one or more teamspeak viewer menu's). This means that on a busy website, the plugin sends out many requests to your TeamSpeak server. 
