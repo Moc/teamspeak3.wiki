@@ -1,12 +1,12 @@
  * [Home](https://github.com/Moc/teamspeak3/wiki)
 
- # [Important information](https://github.com/moc/teamspeak3/wiki/Important-information)
- * Requirements
- * ServerQuery, Caching & Whitelisting
+*[Important information](https://github.com/moc/teamspeak3/wiki/Important-information) 
+  * [Requirements](https://github.com/moc/teamspeak3/wiki/Important-information#wiki-requirements)
+  * [ServerQuery, Caching & Whitelisting](https://github.com/moc/teamspeak3/wiki/Important-information#wiki-serverquery-caching--whitelisting)
 
-# [Adding new servers](https://github.com/moc/teamspeak3/wiki/Adding-new-servers)
+* [Adding new servers](https://github.com/moc/teamspeak3/wiki/Adding-new-servers) 
  
- # [Zones](https://github.com/moc/teamspeak3/wiki/Zones)
- * What are they? 
- * How to use them? 
- * How to add more?
+* [Zones](https://github.com/moc/teamspeak3/wiki/Zones) 
+  * [What are zones?](https://github.com/moc/teamspeak3/wiki/Zones#wiki-what-are-zones)
+  * [How can you use zones?](https://github.com/moc/teamspeak3/wiki/Zones#wiki-how-can-you-use-zones)
+  * [How to add more zones?](https://github.com/moc/teamspeak3/wiki/Zones#wiki-how-to-add-more-zones)
