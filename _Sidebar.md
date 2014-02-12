@@ -1,4 +1,4 @@
  * [Introduction](Home.md). 
- * [Quickstart](Quickstart.md)
+ * [Important information](Importantinfo.md)
  * [Adding new servers](Addservers.md)
  * [Zones](Zones.md)
