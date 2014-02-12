@@ -1,5 +1,3 @@
-# Important information #
-
 Please read through this information carefully to ensure proper functionality of the TeamSpeak 3 plugin. 
 
 ## Requirements ##

@@ -1,4 +1,4 @@
  * [Introduction](Home.md). 
- * [Important information](Important information.md)
- * [Adding new servers](Addservers.md)
- * [Zones](Zones.md)
+ * [Important information](https://github.com/moc/teamspeak3/wiki/Important-information)
+ * Adding new servers
+ * Zones
