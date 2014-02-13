@@ -1,3 +1,5 @@
+This page answers some of the Frequently Asked Questions (FAQ) about the TeamSpeak3 plugin. 
+
 ### I get the following error, why?: ###
 ```Error (ID3331): 
 flood ban```
