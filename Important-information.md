@@ -7,8 +7,6 @@ Please read through this information carefully to ensure proper functionality of
 
 **To be clear**: e107 v1.x (or prior) is not supported, nor is any PHP version prior to PHP 5.3! 
 
-If your website is running on anything lower than PHP 5.3.0,  you are over  **FIVE YEARS  behind on schedule!** PHP 5.3.0 was released on the 30th of June 2009, do something!
-
 ##  ServerQuery, Caching & Whitelisting ##
 ### ServerQuery ###
 This plugin uses the TeamSpeak ServerQuery functionality to retrieve information such as channels and current active clients on your TeamSpeak server. This information is then displayed in for example the viewer menus. 
